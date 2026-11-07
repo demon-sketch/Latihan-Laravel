@@ -27,6 +27,11 @@ const mainNavItems: NavItem[] = [
         href: '/users',
         icon: LayoutGrid,
     },
+    {
+        title: 'Product Management',
+        href: '/product',
+        icon: LayoutGrid,
+    },
 ];
 
 const footerNavItems: NavItem[] = [
